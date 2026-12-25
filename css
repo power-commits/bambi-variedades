@@ -1,0 +1,118 @@
+/* ===== RESET & BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --rosa: #e91e63;
+    --rosa-escuro: #c2185b;
+    --amarelo: #ffc107;
+    --azul: #2196f3;
+    --verde: #4caf50;
+    --laranja: #ff7043;
+    --roxo: #9c27b0;
+    --texto: #2c3e50;
+    --texto-claro: #6c757d;
+    --fundo: #f8f9fa;
+    --branco: #ffffff;
+    --sombra: 0 4px 20px rgba(0, 0, 0, 0.08);
+    --sombra-hover: 0 8px 30px rgba(0, 0, 0, 0.15);
+    --borda: #e9ecef;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--texto);
+    background: var(--fundo);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background: var(--branco);
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    font-size: 2.2rem;
+    color: var(--rosa);
+    transition: transform 0.3s;
+}
+
+.logo:hover .logo-icon {
+    transform: rotate(-15deg) scale(1.1);
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.logo-name {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--rosa);
+    letter-spacing: -0.5px;
+}
+
+.logo-tagline {
+    font-size: 0.72rem;
+    color: var(--texto-claro);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-list {
+    display: flex;
+    gap: 8px;
+}
+
+.nav-list a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 14px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--texto);
+    border-radius: 8px
